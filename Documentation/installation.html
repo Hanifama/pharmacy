@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en-gb" dir="ltr">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>App Installation</title>
+  <link rel="shortcut icon" type="image/png" href="https://via.placeholder.com/16x16">
+  <link href="https://fonts.googleapis.com/css?family=Muli:300,400,500,600,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/main.css" />
+  <script src="js/uikit.js"></script>
+</head>
+
+<body>
+
+  <header class="uk-background-primary uk-background-norepeat uk-background-cover uk-background-center-center uk-light"
+    style="background-color: #1a5692;">
+    <nav class="uk-navbar-container">
+      <div class="uk-container">
+        <div data-uk-navbar>
+          <div class="uk-navbar-right">
+            <ul class="uk-navbar-nav uk-visible@m">
+              <li class="uk-active"><a href="index.html">Home</a></li>
+              <li><a href="installation.html">Installation</a></li>
+              <li><a href="getting-started.html">Getting Started</a></li>
+              <li><a href="documentation.html">Documentation</a></li>
+              <li><a href="developers-guide.html">Developers Guide</a></li>
+              <li>
+                <div class="uk-navbar-item">
+                  <a class="uk-button uk-button-small uk-button-primary-outline"
+                    href="https://spantiklab.com/contact">Contact</a>
+                </div>
+              </li>
+            </ul>
+            <a class="uk-navbar-toggle uk-hidden@m" href="#offcanvas" data-uk-toggle><span
+                data-uk-navbar-toggle-icon></span> <span class="uk-margin-small-left">Menu</span></a>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <div class="uk-section uk-position-relative uk-position-z-index"
+      data-uk-scrollspy="cls: uk-animation-slide-bottom-medium; repeat: true">
+      <div class="uk-container">
+        <h1 class="uk-text-center uk-margin-remove-top">Installation</h1>
+      </div>
+    </div>
+  </header>
+
+  <div class="uk-section uk-section-muted">
+    <div class="uk-container">
+      <ul class="uk-breadcrumb uk-margin-medium-top-">
+        <li><a href="index.html">Home</a></li>
+        <li><span>Installation</span></li>
+      </ul>
+      <div class="uk-background-default uk-border-rounded uk-box-shadow-small">
+        <div class="uk-container uk-container-xsmall uk-padding-large">
+          <article class="uk-article">
+            <h1 class="uk-article-title">Installing on Hosting Server</h1>
+            <p class="uk-text-lead uk-text-muted">
+              If you are planning to install the app on your domain then follow the instructions given below
+            </p>
+            <div class="uk-article-content">
+
+              <p>Login into your cpanel account and create a sub domain </p>
+
+              <figure data-uk-lightbox="animation: slide">
+                <a class="uk-inline" href="images/sub-domain-app.png" data-caption="sub-domain-app">
+                  <img src="images/sub-domain-app.png" alt="sub-domain-app">
+                  <div class="uk-position-center">
+                    <span data-uk-overlay-icon></span>
+                  </div>
+                </a>
+              </figure>
+
+              <p>After creating a sub domain go to the file manager and navigate inside into the newly created sub
+                domain.In this case we have created a new sub domain name medixv4.spantiklab.com
+              </p>
+
+
+              <p>Copy files located inside the App folder that you have downloaded from envato purchase. See the image
+                below
+                for the reference of app structure.</p>
+
+              <figure data-uk-lightbox="animation: slide">
+                <a class="uk-inline" href="images/domain-files-spantiklab.png" data-caption="domain-files-spantiklab">
+                  <img src="images/domain-files-spantiklab.png" alt="domain-files-spantiklab">
+                  <div class="uk-position-center">
+                    <span data-uk-overlay-icon></span>
+                  </div>
+                </a>
+              </figure>
+
+              <p>Now lets create a database by navigating into Databases section of your cpanel home screen. </p>
+
+              <p>Click on Mysql Databases </p>
+
+
+              <p>Now create a new database in this case we are creating a database name medixv4 see the image below for
+                the reference</p>
+
+              <figure data-uk-lightbox="animation: slide">
+                <a class="uk-inline" href="images/create-db-spantiklab.png" data-caption="create-db-spantiklab">
+                  <img src="images/create-db-spantiklab.png" alt="create-db-spantiklab">
+                  <div class="uk-position-center">
+                    <span data-uk-overlay-icon></span>
+                  </div>
+                </a>
+              </figure>
+
+              <p>After creating a database, create a new user for the database we just have created above. Copy the user
+                name and password somewhere, we are going to use this later on.</p>
+
+              <figure data-uk-lightbox="animation: slide">
+                <a class="uk-inline" href="images/create-user-spantiklab.png" data-caption="create-user-spantiklab">
+                  <img src="images/create-user-spantiklab.png" alt="create-user-spantiklab">
+                  <div class="uk-position-center">
+                    <span data-uk-overlay-icon></span>
+                  </div>
+                </a>
+              </figure>
+
+
+              <p>Now assign the newly created user to the database</p>
+
+              <figure data-uk-lightbox="animation: slide">
+                <a class="uk-inline" href="images/assign-user-spantiklab.png" data-caption="assign-user-spantiklab">
+                  <img src="images/assign-user-spantiklab.png" alt="assign-user-spantiklab">
+                  <div class="uk-position-center">
+                    <span data-uk-overlay-icon></span>
+                  </div>
+                </a>
+              </figure>
+
+
+              <p>Now lets create a database by navigating into Databases section of your cpanel home screen. </p>
+
+              <p>Click on phpMyAdmin </p>
+
+              <p>Now you will be able to see the newly created database</p>
+
+              <figure data-uk-lightbox="animation: slide">
+                <a class="uk-inline" href="images/php-my-admin.png" data-caption="php-my-admin">
+                  <img src="images/php-my-admin.png" alt="php-my-admin">
+                  <div class="uk-position-center">
+                    <span data-uk-overlay-icon></span>
+                  </div>
+                </a>
+              </figure>
+
+              <p>
+                After creating database in phpmyadmin . Copy the database from the downloaded folder and import inside newly created
+                database in our case it was medix_v4.See below image for the reference.
+               </p>
+
+               <figure data-uk-lightbox="animation: slide">
+                 <a class="uk-inline" href="images/import-db-localhost.png" data-caption="phpmyadmin_medix">
+                   <img src="images/import-db-localhost.png" alt="phpmyadmin_medix">
+                   <div class="uk-position-center">
+                     <span data-uk-overlay-icon></span>
+                   </div>
+                 </a>
+               </figure>
+
+              <p>Navigate to the sub domain inside file manager . Edit file located inside your sub domain/backend/.env
+                . See
+                the image below for the reference.
+              </p>
+
+              <div class="language-bash highlighter-rouge">
+                <div class="highlight">
+                  <pre class="highlight"><code> Your sub domain/backend/.env </code></pre>
+                </div>
+              </div>
+
+              <p>Choose the database and click on the import button on phpmyadmin.</p>
+
+              <figure data-uk-lightbox="animation: slide">
+                <a class="uk-inline" href="images/env-spantiklab.png" data-caption="env-spantiklab">
+                  <img src="images/env-spantiklab.png" alt="env-spantiklab">
+                  <div class="uk-position-center">
+                    <span data-uk-overlay-icon></span>
+                  </div>
+                </a>
+              </figure>
+
+              <p>
+                Left click on .env file and edit this file .
+                Set the following variables APP_URL,DB_DATABASE,DB_USERNAME,DB_PASSWORD
+              </p>
+              <p>
+                Use the same user name and password that we just created previously and set the App Url.
+                See the below image for the reference.
+              </p>
+
+              <figure data-uk-lightbox="animation: slide">
+                <a class="uk-inline" href="images/env-file-spantiklab.png" data-caption="env-file-spantiklab">
+                  <img src="images/env-file-spantiklab.png" alt="env-file-spantiklab">
+                  <div class="uk-position-center">
+                    <span data-uk-overlay-icon></span>
+                  </div>
+                </a>
+              </figure>
+
+
+              <p>
+                Now open a new tab on your browser and type the url of your sub domain.If everything is good you will be
+                able to see the
+                installation screen of the app.
+              </p>
+            </div>
+            <div class="uk-margin-large-top paginate-post">
+              <div class="uk-child-width-expand@s uk-grid-large" data-uk-grid>
+                <div>
+                  <div><a href="index.html" class="uk-remove-underline hvr-back" href="article.html">&larr; Previous</a>
+                  </div>
+                </div>
+                <div class="uk-text-right">
+                  <div><a class="uk-remove-underline hvr-forward" href="article.html">Next &rarr;</a></div>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <footer class="uk-section uk-text-center uk-text-muted">
+    <div class="uk-container uk-container-small">
+      <div class="uk-margin-medium uk-text-small uk-link-muted">Develop with love by <a
+          href="https://spantiklab.com/">Spantik Lab</a></div>
+    </div>
+  </footer>
+
+  <script src="js/awesomplete.js"></script>
+  <script src="js/custom.js"></script>
+
+
+</body>
+
+</html>

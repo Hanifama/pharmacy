@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en-gb" dir="ltr">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Getting Started</title>
+  <link rel="shortcut icon" type="image/png" href="https://via.placeholder.com/16x16">
+  <link href="https://fonts.googleapis.com/css?family=Muli:300,400,500,600,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/main.css" />
+  <script src="js/uikit.js"></script>
+</head>
+
+<body>
+
+  <header class="uk-background-primary uk-background-norepeat uk-background-cover uk-background-center-center uk-light"
+    style="background-color: #1a5692;">
+    <nav class="uk-navbar-container">
+      <div class="uk-container">
+        <div data-uk-navbar>
+          <div class="uk-navbar-right">
+            <ul class="uk-navbar-nav uk-visible@m">
+              <li class="uk-active"><a href="index.html">Home</a></li>
+              <li><a href="installation.html">Installation</a></li>
+              <li><a href="getting-started.html">Getting Started</a></li>
+              <li><a href="documentation.html">Documentation</a></li>
+              <li><a href="developers-guide.html">Developers Guide</a></li>
+              <li>
+                <div class="uk-navbar-item">
+                  <a class="uk-button uk-button-small uk-button-primary-outline"
+                    href="https://spantiklab.com/contact">Contact</a>
+                </div>
+              </li>
+            </ul>
+            <a class="uk-navbar-toggle uk-hidden@m" href="#offcanvas" data-uk-toggle><span
+                data-uk-navbar-toggle-icon></span> <span class="uk-margin-small-left">Menu</span></a>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <div class="uk-section uk-position-relative uk-position-z-index"
+      data-uk-scrollspy="cls: uk-animation-slide-bottom-medium; repeat: true">
+      <div class="uk-container">
+        <h1 class="uk-text-center uk-margin-remove-top">Getting Started</h1>
+      </div>
+    </div>
+  </header>
+
+  <div class="uk-section uk-section-muted">
+    <div class="uk-container">
+      <ul class="uk-breadcrumb uk-margin-medium-top-">
+        <li><a href="index.html">Home</a></li>
+        <li><span>Getting Started</span></li>
+      </ul>
+      <div class="uk-background-default uk-border-rounded uk-box-shadow-small">
+        <div class="uk-container uk-container-xsmall uk-padding-large">
+          <article class="uk-article">
+            <h1 class="uk-article-title">Setting up Store</h1>
+
+            <p class="uk-text-lead uk-text-muted">Before continuing to this section, if you have not yet install the app
+              please read the installation part first. </p>
+
+            <p class="uk-text-lead uk-text-muted">For local Pc installation navigate to the url given below
+            </p>
+            <div class="uk-article-content">
+              <div class="language-bash highlighter-rouge">
+                <div class="highlight">
+                  <pre class="highlight"><code>http://localhost/pos</code></pre>
+                </div>
+              </div>
+
+              <p class="uk-text-lead uk-text-muted">For hosting server installation navigate to your sub domain which
+                you have created while installation.In our case it is
+              </p>
+              <div class="uk-article-content">
+                <div class="language-bash highlighter-rouge">
+                  <div class="highlight">
+                    <pre class="highlight"><code>https://medixv4.spantiklab.com</code></pre>
+                  </div>
+                </div>
+
+
+                <p>If everything is good you will be able to see the app installation screen as shown in the ref image
+                  below :</p>
+
+                <figure data-uk-lightbox="animation: slide">
+                  <img src="images/installation-screen.png" alt="App installation">
+                  <div class="uk-position-center">
+                    <span data-uk-overlay-icon></span>
+                  </div>
+                </figure>
+
+                <p>Fill out all the given fields and click install.</p>
+
+                <p>After installation you will be redirected to the login screen.Login with the user email and password
+                  you just created while installing the app. </p>
+
+                <h3 class="uk-card-title uk-margin-remove uk-text-primary">
+                  Step 1 : Setting Taxes
+                </h3>
+
+                <p>After logging inside the app from the menu go to Initialization / Branches page. You can see the
+                  newly created store there.Click on edit button </p>
+
+                <p>A popup will appear with the store details .Fill out the missing fields, The important thing here is
+                  the taxes that you required to setup </p>
+
+                <figure data-uk-lightbox="animation: slide">
+                  <img src="images/setting-taxes-spantik-lab.png" alt="App installation">
+                  <div class="uk-position-center">
+                    <span data-uk-overlay-icon></span>
+                  </div>
+                </figure>
+
+                <p>In this case we have 2 taxes SGST and CGST each is 6% and both are required. </p>
+
+                <p>Set the taxes according to your need.Important thing here is check the show checkbox otherwise i wont
+                  be selected. </p>
+
+                <p>Required and Optional radio buttons you see is also important here. Choose required when you want to
+                  apply this tax for all customers,Choose optional when you want to apply this for only specific
+                  customer.</p>
+
+                <p>Next to Required/Optional radio button there is a dropdown for accounting head,This is very important
+                  here for passing financial entry against the taxes. </p>
+
+                <p>You can create a new accounting head from the Chart of Account option from Initialization menu.Go a
+                  head and create a new one or edit the existing ones.</p>
+
+                <h3 class="uk-card-title uk-margin-remove uk-text-primary">
+                  Step 2 : Setting Bank Accounts
+                </h3>
+
+                <p>After Taxes its time to setup your bank account from which your store perform bushiness.</p>
+
+                <div class="language-bash highlighter-rouge">
+                  <div class="highlight">
+                    <pre
+                      class="highlight"><code><b> Note: </b> Setting the bank account is important if you want to use Multi Payment method like Debit or Credit Cards.</code></pre>
+                  </div>
+                </div>
+
+                <p>From Initialization menu go to the Banks and click on the Plus button to add a new bank account</p>
+
+                <figure data-uk-lightbox="animation: slide">
+                  <img src="images/add-bank-account.png" alt="Add Bank Account Spantik lab">
+                  <div class="uk-position-center">
+                    <span data-uk-overlay-icon></span>
+                  </div>
+                </figure>
+
+                <p>Fill out all the required fields.The important thing here is the account type.If you already have
+                  balance in your account the choose Existing Account from the menu
+                  Choose the date and enter the amount of balance you have in this bank account till this date amd click
+                  Save.
+                </p>
+
+                <h3 class="uk-card-title uk-margin-remove uk-text-primary">
+                  Step 3 : Setting Payment Methods
+                </h3>
+
+                <p>
+                  After Creating Bank account its time to create a Payment methods you deal with.From the Initialization
+                  menu
+                  choose Payment Methods option,Click in Plus button.
+                </p>
+
+                <figure data-uk-lightbox="animation: slide">
+                  <img src="images/payment-method-spantik-lab.png" alt="Payment Method Spantik lab">
+                  <div class="uk-position-center">
+                    <span data-uk-overlay-icon></span>
+                  </div>
+                </figure>
+
+                <p>
+                  Fill out all the required fields. Choose the bank account where these payments will go.If you are
+                  charging the card expenses of bank from customer then choose customer,
+                  Card expenses will be automatically be added to your customers bill.
+                </p>
+
+                <p>For Further details about the app read the Documentation section</p>
+
+                <div class="uk-margin-large-top paginate-post">
+                  <div class="uk-child-width-expand@s uk-grid-large" data-uk-grid>
+                    <div>
+                      <div><a href="index.html" class="uk-remove-underline hvr-back" href="article.html">&larr;
+                          Previous</a></div>
+                    </div>
+                    <div class="uk-text-right">
+                      <div><a href="documentation.html" class="uk-remove-underline hvr-forward"
+                          href="article.html">Documentation &rarr;</a></div>
+                    </div>
+                  </div>
+                </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <footer class="uk-section uk-text-center uk-text-muted">
+    <div class="uk-container uk-container-small">
+      <div class="uk-margin-medium uk-text-small uk-link-muted">Develop with love by <a
+          href="https://spantiklab.com/">Spantik Lab</a></div>
+    </div>
+  </footer>
+
+  <script src="js/awesomplete.js"></script>
+  <script src="js/custom.js"></script>
+
+
+</body>
+
+</html>

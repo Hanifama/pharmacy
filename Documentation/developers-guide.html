@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en-gb" dir="ltr">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Developers Guide</title>
+  <link rel="shortcut icon" type="image/png" href="https://via.placeholder.com/16x16">
+  <link href="https://fonts.googleapis.com/css?family=Muli:300,400,500,600,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/main.css" />
+  <script src="js/uikit.js"></script>
+</head>
+
+<body>
+
+  <header class="uk-background-primary uk-background-norepeat uk-background-cover uk-background-center-center uk-light"
+    style="background-color: #1a5692;">
+    <nav class="uk-navbar-container">
+      <div class="uk-container">
+        <div data-uk-navbar>
+          <div class="uk-navbar-right">
+            <ul class="uk-navbar-nav uk-visible@m">
+              <li class="uk-active"><a href="index.html">Home</a></li>
+              <li><a href="installation.html">Installation</a></li>
+              <li><a href="getting-started.html">Getting Started</a></li>
+              <li><a href="documentation.html">Documentation</a></li>
+              <li><a href="developers-guide.html">Developers Guide</a></li>
+              <li>
+                <div class="uk-navbar-item">
+                  <a class="uk-button uk-button-small uk-button-primary-outline"
+                    href="https://spantiklab.com/contact">Contact</a>
+                </div>
+              </li>
+            </ul>
+            <a class="uk-navbar-toggle uk-hidden@m" href="#offcanvas" data-uk-toggle><span
+                data-uk-navbar-toggle-icon></span> <span class="uk-margin-small-left">Menu</span></a>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <div class="uk-section uk-position-relative uk-position-z-index"
+      data-uk-scrollspy="cls: uk-animation-slide-bottom-medium; repeat: true">
+      <div class="uk-container">
+        <h1 class="uk-text-center uk-margin-remove-top">Developers Guide</h1>
+      </div>
+    </div>
+  </header>
+
+  <div class="uk-section uk-section-muted">
+    <div class="uk-container">
+      <ul class="uk-breadcrumb uk-margin-medium-top-">
+        <li><a href="index.html">Home</a></li>
+        <li><span>Developers Guide</span></li>
+      </ul>
+      <div class="uk-background-default uk-border-rounded uk-box-shadow-small">
+        <div class="uk-container uk-container-xsmall uk-padding-large">
+          <article class="uk-article">
+            <h1 class="uk-article-title">Setting Up Development Environment</h1>
+
+            <p class="uk-text-lead uk-text-muted">To make changes in the existing app you need to setup a dev
+              environment. </p>
+
+            <p class="uk-text-lead uk-text-muted">Lets discuss the required tools and libraries to setup your dev
+              machine.
+            </p>
+
+
+            <div class="uk-article-content">
+
+              <ul>
+                <li>Node js >= 12 </li>
+                <li>Laravel 8</li>
+                <li>Typescript 4.6.2</li>
+                <li>Vue js > 3.0</li>
+                <li>PHP >= 7.4</li>
+                <li>Xampp Server</li>
+                <li>Prime vue > 3</li>
+              </ul>
+
+
+              <p>Lets start with the Node Js installation. Node js is mainly required for its package manager npm.
+                To download node js link below and the platform we are using for this dev environment is for Windows.
+              </p>
+
+              <div class="language-bash highlighter-rouge">
+                <div class="highlight">
+                  <pre class="highlight"><code>https://nodejs.org/en/download/</code></pre>
+                </div>
+              </div>
+
+              <p>After Node lets download the xampp server from apache. Make sure to download PHP version >= 7.4 for
+                Windows platform.</p>
+
+              <div class="language-bash highlighter-rouge">
+                <div class="highlight">
+                  <pre class="highlight"><code>https://www.apachefriends.org/download.html</code></pre>
+                </div>
+              </div>
+
+              <p>Install both xampp and Node after downloading it. To verify that node installed correctly on your
+                machine open command prompt and type node -v to verify its installed correctly.</p>
+
+              <div class="language-bash highlighter-rouge">
+                <div class="highlight">
+                  <pre class="highlight"><code>node -v</code></pre>
+                </div>
+              </div>
+
+              <p>You will be able to see the node version if everything is installed correctly.</p>
+
+              <p>For the front end design of the app we have used Prime vue.You can learn more about the components and
+                UI we used in this app from prime vue site. </p>
+
+              <div class="language-bash highlighter-rouge">
+                <div class="highlight">
+                  <pre class="highlight"><code>https://www.primefaces.org/primevue/setup</code></pre>
+                </div>
+              </div>
+
+              <p>For the backend APIs we have used Laravel 8 .Visit Laravel to learn more about it.</p>
+
+              <div class="language-bash highlighter-rouge">
+                <div class="highlight">
+                  <pre class="highlight"><code>https://laravel.com/</code></pre>
+                </div>
+              </div>
+
+              <p>
+                Navigate into xampp directory inside xampp/htdocs.Create a new folder name pos inside htdocs dir.
+              </p>
+
+              <p>
+                Copy the source code from source_code folder that you downloaded from Envato to the pos directory of
+                htdocs.
+              </p>
+
+              <p>Open your xampp control panel and start apache and mysql</p>
+
+              <figure data-uk-lightbox="animation: slide">
+                <a class="uk-inline" href="images/xampp-control.jpg" data-caption="VS Code Spantik Lab">
+                  <img src="images/xampp-control.jpg" alt="VS Code Spantik Lab">
+                  <div class="uk-position-center">
+                    <span data-uk-overlay-icon></span>
+                  </div>
+                </a>
+              </figure>
+
+              <p>Open a new tab and create a new database in phpmyadmin name medix_v4</p>
+
+              <div class="language-bash highlighter-rouge">
+                <div class="highlight">
+                  <pre class="highlight"><code>localhost/phpmyadmin</code></pre>
+                </div>
+              </div>
+
+              <figure data-uk-lightbox="animation: slide">
+                <a class="uk-inline" href="images/phpmyadmin_medix.PNG" data-caption="phpmyadmin_medix">
+                  <img src="images/phpmyadmin_medix.PNG" alt="phpmyadmin_medix">
+                  <div class="uk-position-center">
+                    <span data-uk-overlay-icon></span>
+                  </div>
+                </a>
+              </figure>
+
+
+
+
+              <p>
+                Open the pos folder to any text editor or IDE. In our case we are using VS Code.Open a terminal in vs
+                code and run this command
+              </p>
+
+              <div class="language-bash highlighter-rouge">
+                <div class="highlight">
+                  <pre class="highlight"><code>npm install</code></pre>
+                </div>
+              </div>
+
+              <figure data-uk-lightbox="animation: slide">
+                <a class="uk-inline" href="images//vs-code-spantik-lab.png" data-caption="vs-code-spantik-lab">
+                  <img src="images/vs-code-spantik-lab.png" alt="vs-code-spantik-lab">
+                  <div class="uk-position-center">
+                    <span data-uk-overlay-icon></span>
+                  </div>
+                </a>
+              </figure>
+
+              <p>npm install will download all the required packages from npm registry.The list of packages it will
+                download are listed on package.json file. </p>
+
+              <p>After installing all the required package now run:</p>
+
+              <div class="language-bash highlighter-rouge">
+                <div class="highlight">
+                  <pre class="highlight"><code>php artisan serve</code></pre>
+                </div>
+              </div>
+
+              <p>The above command will start backend services to listen from frontend.</p>
+
+              <p>Now start serving the frontend site by type below command in vs code terminal.</p>
+
+              <div class="language-bash highlighter-rouge">
+                <div class="highlight">
+                  <pre class="highlight"><code>npm run watch</code></pre>
+                </div>
+              </div>
+
+              <p>Open a new tab on your browser and type :</p>
+
+              <div class="language-bash highlighter-rouge">
+                <div class="highlight">
+                  <pre class="highlight"><code>localhost:8000</code></pre>
+                </div>
+              </div>
+
+              <p>If everything is good you will be able to see the installation page on your screen.</p>
+
+              <p>To learn more about php artisan command visit laravel.com</p>
+
+              <div class="uk-margin-large-top paginate-post">
+                <div class="uk-child-width-expand@s uk-grid-large" data-uk-grid>
+                  <div>
+                    <div><a href="index.html" class="uk-remove-underline hvr-back">&larr; Previous</a></div>
+                  </div>
+                </div>
+              </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <footer class="uk-section uk-text-center uk-text-muted">
+    <div class="uk-container uk-container-small">
+      <div class="uk-margin-medium uk-text-small uk-link-muted">Develop with love by <a
+          href="https://spantiklab.com/">Spantik Lab</a></div>
+    </div>
+  </footer>
+
+  <script src="js/awesomplete.js"></script>
+  <script src="js/custom.js"></script>
+
+
+</body>
+
+</html>
